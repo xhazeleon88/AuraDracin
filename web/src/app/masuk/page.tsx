@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { signIn } from "next-auth/react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useState } from "react";
@@ -143,11 +142,6 @@ function MasukForm() {
           </>
         ) : null}
       </form>
-
-      <p className="text-muted mt-6 text-center text-xs">
-        Admin demo: admin@auradracin.com / admin123456 ·{" "}
-        <Link href="/admin">Panel admin</Link>
-      </p>
     </div>
   );
 }
